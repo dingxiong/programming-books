@@ -83,17 +83,6 @@
   - [curl](codesource/curl.md)
   - [jdk](codesource/jdk.md)
 
-- [System Design](system-design/README.md)
-  - [Real-time Marketplace](system-design/real-time-marketplace.md)
-  - [File Blob Storage](system-design/file-blob-storage.md)
-  - [Feed & Timeline System](system-design/feed.md)
-  - [Log & Metric & Tracing & Alerting](system-design/logs.md)
-  - [Payment system](system-design/payment.md)
-  - [K-V Store](system-design/kv.md)
-  - [Caching](system-design/cache.md)
-  - [Autocompletion](system-design/auto-completion.md)
-  - [Search Engine](system-design/search-engine.md)
-  - [Messaging & Chat](system-design/messaging.md)
 
 - [Machine Learning](ml/README.md)
   - [BPE](ml/bpe.md)
